@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="40" fill="#0f172a"/>
+  <circle cx="160" cy="110" r="60" fill="url(#grad)" opacity="0.8"/>
+  <rect x="70" y="190" width="180" height="90" rx="45" fill="#1e293b" stroke="#3b82f6" stroke-width="6"/>
+  <text x="50%" y="175" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#e2e8f0" text-anchor="middle">Payal Sahu</text>
+</svg>
+
+
